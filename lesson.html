@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesson Assistant | StudyPilot</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<script src="https://cdn.botpress.cloud/webchat/v3.2/inject.js"></script>
+<script src="js/chatbot.js"></script>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2>🎓 StudyPilot</h2>
+        <ul>
+            <li><a href="dashboard.html">🏠 Dashboard</a></li>
+            <li><a href="assignment.html">📄 Assignments</a></li>
+            <li><a href="lesson.html">📚 Lessons</a></li>
+            <li><a href="planner.html">📅 Planner</a></li>
+            <li><a href="quiz.html">🧩 Quiz Log</a></li>
+            <li><a href="index.html">⬅ Home</a></li>
+        </ul>
+    </aside>
+
+    <!-- Main -->
+    <main class="main-content">
+
+        <div class="dashboard-header">
+            <div>
+                <h1>📚 Lesson Assistant</h1>
+                <p>Upload lecture notes to organise and review your learning materials.</p>
+            </div>
+        </div>
+
+        <!-- Upload Notes -->
+        <div class="dashboard-card">
+            <h2>Upload Lesson Notes</h2>
+            <div class="upload-area">
+                <input 
+                    type="file" 
+                    id="lessonFile" 
+                    accept=".pdf,.ppt,.pptx,.doc,.docx,.txt"
+                >
+                <p>Drag & Drop lecture notes here</p>
+                <p>or click to browse</p>
+            </div>
+            <!-- Added type="button" to prevent browser redirect -->
+            <button 
+                type="button" 
+                class="primary-btn" 
+                id="summariseLesson"
+            >
+                Process Lesson
+            </button>
+        </div>
+
+        <br>
+
+        <!-- Lesson Summary -->
+        <div class="dashboard-card">
+            <h2>Lesson Summary</h2>
+            <div id="lessonSummary">
+                <p>Upload lecture notes to generate a summary.</p>
+            </div>
+        </div>
+
+        <br>
+
+        <!-- Key Topics -->
+        <div class="dashboard-card">
+            <h2>Key Topics Covered</h2>
+            <ul id="topicsList">
+                <li>No lesson uploaded.</li>
+            </ul>
+        </div>
+
+        <br>
+
+        <!-- Study Tips -->
+        <div class="dashboard-card">
+            <h2>Study Recommendations</h2>
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <h3>📝 Review Notes</h3>
+                    <p>Spend 20–30 minutes reviewing today's lesson after class.</p>
+                </div>
+
+                <div class="tip-card">
+                    <h3>❓ Ask Questions</h3>
+                    <p>Use the Botpress assistant if you don't understand a concept.</p>
+                </div>
+
+                <div class="tip-card">
+                    <h3>📅 Plan Revision</h3>
+                    <p>Schedule revision sessions before your next lesson.</p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+</div>
+
+<!-- PDF.js library -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+<!-- Custom JS Logic -->
+<script src="js/lesson.js"></script>
+
+</body>
+
+</html>

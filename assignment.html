@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Assignment Helper | StudyPilot</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<script src="https://cdn.botpress.cloud/webchat/v3.2/inject.js"></script>
+
+<script src="js/chatbot.js"></script>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <h2>🎓 StudyPilot</h2>
+
+        <ul>
+
+            <li><a href="dashboard.html">🏠 Dashboard</a></li>
+
+            <li><a href="assignment.html">📄 Assignments</a></li>
+
+            <li><a href="lesson.html">📚 Lessons</a></li>
+
+            <li><a href="planner.html">📅 Planner</a></li>
+            <li><a href="quiz.html">🧩 Quiz Log</a></li>
+
+            <li><a href="index.html">⬅ Home</a></li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+        <div class="dashboard-header">
+
+            <div>
+
+                <h1>📄 Assignment Helper</h1>
+
+                <p>
+                    Upload an assignment brief and let AI explain it in simple terms.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Upload Section -->
+
+        <div class="dashboard-card">
+
+            <h2>Upload Assignment Brief</h2>
+
+            <div class="upload-area">
+
+                <input
+                    type="file"
+                    id="assignmentFile"
+                    accept=".pdf,.txt"
+                >
+
+                <p>
+
+                    Drag & Drop your assignment here
+
+                </p>
+
+                <p>
+
+                    or click to browse (.pdf or .txt files)
+
+                </p>
+
+            </div>
+
+            <p style="text-align:center; margin: 12px 0; color:#64748b;">— or paste it below —</p>
+
+            <textarea
+                id="assignmentPasteText"
+                rows="8"
+                placeholder="Paste your assignment brief text here..."
+                style="width:100%; padding:10px; border-radius:8px; border:1px solid #cbd5e1; font-family: inherit; resize: vertical; box-sizing: border-box;"
+            ></textarea>
+
+            <br><br>
+
+            <button
+                class="primary-btn"
+                id="generateSummary"
+            >
+
+                Generate AI Summary
+
+            </button>
+
+        </div>
+
+        <br>
+
+        <!-- AI Results -->
+
+        <div
+            class="dashboard-card"
+            id="summaryCard"
+        >
+
+            <h2>AI Summary</h2>
+
+            <div id="summaryOutput">
+
+                <p>
+
+                    Upload an assignment to begin.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <br>
+
+        <!-- Rubric -->
+
+        <div class="dashboard-card">
+
+            <h2>Rubric Breakdown</h2>
+
+            <table class="rubric-table">
+
+                <tr>
+
+                    <th>Criteria</th>
+
+                    <th>Status</th>
+
+                </tr>
+
+                <tr>
+
+                    <td>Main Objective</td>
+
+                    <td id="objectiveStatus">Waiting...</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Deliverables</td>
+
+                    <td id="deliverableStatus">Waiting...</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Submission Date</td>
+
+                    <td id="dateStatus">Waiting...</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Important Keywords</td>
+
+                    <td id="keywordStatus">Waiting...</td>
+
+                </tr>
+
+            </table>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="js/upload.js"></script>
+
+</body>
+
+</html>

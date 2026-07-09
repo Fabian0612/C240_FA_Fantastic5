@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Study Planner | StudyPilot</title>
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<script src="https://cdn.botpress.cloud/webchat/v3.2/inject.js"></script>
+
+<script src="js/chatbot.js"></script>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <h2>🎓 StudyPilot</h2>
+
+        <ul>
+
+            <li><a href="dashboard.html">🏠 Dashboard</a></li>
+
+            <li><a href="assignment.html">📄 Assignments</a></li>
+
+            <li><a href="lesson.html">📚 Lessons</a></li>
+
+            <li><a href="planner.html">📅 Planner</a></li>
+            <li><a href="quiz.html">🧩 Quiz Log</a></li>
+
+            <li><a href="index.html">⬅ Home</a></li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+        <div class="dashboard-header">
+
+            <div>
+
+                <h1>📅 Study Planner</h1>
+
+                <p>
+
+                    Organise your week and keep track of upcoming deadlines.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Weekly Overview -->
+
+        <div class="dashboard-card">
+
+            <h2>Weekly Study Progress</h2>
+
+            <div class="progress-group">
+
+                <p>Monday</p>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width:80%"></div>
+                </div>
+
+                <p>Tuesday</p>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width:55%"></div>
+                </div>
+
+                <p>Wednesday</p>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width:20%"></div>
+                </div>
+
+                <p>Thursday</p>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width:65%"></div>
+                </div>
+
+                <p>Friday</p>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width:90%"></div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <br>
+
+        <!-- Today's Tasks -->
+
+        <div class="dashboard-card">
+
+            <h2>Today's Tasks</h2>
+
+            <div class="task-list">
+
+                <label>
+
+                    <input type="checkbox">
+
+                    Finish Database Report
+
+                </label>
+
+                <label>
+
+                    <input type="checkbox">
+
+                    Review UX Lecture Notes
+
+                </label>
+
+                <label>
+
+                    <input type="checkbox">
+
+                    Ask Botpress about Assignment
+
+                </label>
+
+                <label>
+
+                    <input type="checkbox">
+
+                    Revise Networking Concepts
+
+                </label>
+
+            </div>
+
+        </div>
+
+        <br>
+
+        <!-- Upcoming Deadlines -->
+
+        <div class="dashboard-card">
+
+            <h2>Upcoming Deadlines</h2>
+
+            <table class="rubric-table">
+
+                <tr>
+
+                    <th>Module</th>
+
+                    <th>Task</th>
+
+                    <th>Due</th>
+
+                </tr>
+
+                <tr>
+
+                    <td>Database</td>
+
+                    <td>Project Report</td>
+
+                    <td>3 Days</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>UX Design</td>
+
+                    <td>Prototype</td>
+
+                    <td>Tomorrow</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>AI Module</td>
+
+                    <td>Presentation</td>
+
+                    <td>Friday</td>
+
+                </tr>
+
+            </table>
+
+        </div>
+
+        <br>
+
+        <!-- Reminder Panel -->
+
+        <div class="dashboard-card">
+
+            <h2>🔔 Reminder Centre</h2>
+
+            <p>
+
+                Add a revision session to your Google Calendar, powered by your n8n workflow.
+
+            </p>
+
+            <div id="calendarFormArea">
+
+                <label for="calLesson" style="display:block; margin-bottom:6px; color:#475569; font-weight:500;">Lesson</label>
+                <input
+                    type="text"
+                    id="calLesson"
+                    placeholder="e.g. AI Basics"
+                    style="width:100%; padding:12px; border:1px solid #cbd5e1; border-radius:10px; margin-bottom:18px;"
+                >
+
+                <label for="calDate" style="display:block; margin-bottom:6px; color:#475569; font-weight:500;">Date</label>
+                <input
+                    type="date"
+                    id="calDate"
+                    style="width:100%; padding:12px; border:1px solid #cbd5e1; border-radius:10px; margin-bottom:18px;"
+                >
+
+                <label for="calTime" style="display:block; margin-bottom:6px; color:#475569; font-weight:500;">Start time</label>
+                <input
+                    type="time"
+                    id="calTime"
+                    style="width:100%; padding:12px; border:1px solid #cbd5e1; border-radius:10px; margin-bottom:24px;"
+                >
+
+                <button class="primary-btn" id="saveToCalendarBtn">
+                    Save to Calendar
+                </button>
+
+            </div>
+
+            <div id="calendarStatusOutput" style="margin-top:18px;">
+
+                <p>No session added yet.</p>
+
+            </div>
+
+            <ul>
+
+                <li>📌 Assignment reminders</li>
+
+                <li>📌 Upcoming deadlines</li>
+
+                <li>📌 Weekly planner updates</li>
+
+                <li>📌 Study recommendations</li>
+
+            </ul>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="js/planner.js"></script>
+
+</body>
+
+</html>

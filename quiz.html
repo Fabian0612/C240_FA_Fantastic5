@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Quiz Log | StudyPilot</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<script src="https://cdn.botpress.cloud/webchat/v3.2/inject.js"></script>
+
+<script src="js/chatbot.js"></script>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <h2>🎓 StudyPilot</h2>
+
+        <ul>
+
+            <li><a href="dashboard.html">🏠 Dashboard</a></li>
+
+            <li><a href="assignment.html">📄 Assignments</a></li>
+
+            <li><a href="lesson.html">📚 Lessons</a></li>
+
+            <li><a href="planner.html">📅 Planner</a></li>
+
+            <li><a href="quiz.html">🧩 Quiz Log</a></li>
+
+            <li><a href="index.html">⬅ Home</a></li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+        <div class="dashboard-header">
+
+            <div>
+
+                <h1>🧩 Quiz Log</h1>
+
+                <p>
+                    Chatted with the AI tutor and finished a quiz? Log your result below.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Log Result Form -->
+
+        <div class="dashboard-card">
+
+            <h2>Log My Quiz Result</h2>
+
+            <div id="quizFormArea">
+
+                <label for="studentName" style="display:block; margin-bottom:6px; color:#475569; font-weight:500;">Your name</label>
+                <input
+                    type="text"
+                    id="studentName"
+                    placeholder="e.g. Benson Liang"
+                    style="width:100%; padding:12px; border:1px solid #cbd5e1; border-radius:10px; margin-bottom:18px;"
+                >
+
+                <label for="lessonName" style="display:block; margin-bottom:6px; color:#475569; font-weight:500;">Lesson</label>
+                <input
+                    type="text"
+                    id="lessonName"
+                    placeholder="e.g. AI Basics"
+                    style="width:100%; padding:12px; border:1px solid #cbd5e1; border-radius:10px; margin-bottom:18px;"
+                >
+
+                <label for="quizScore" style="display:block; margin-bottom:6px; color:#475569; font-weight:500;">Score (out of 5)</label>
+                <input
+                    type="number"
+                    id="quizScore"
+                    min="0"
+                    max="5"
+                    placeholder="e.g. 4"
+                    style="width:100%; padding:12px; border:1px solid #cbd5e1; border-radius:10px; margin-bottom:24px;"
+                >
+
+                <button class="primary-btn" id="logResultBtn">
+                    Save Result
+                </button>
+
+            </div>
+
+        </div>
+
+        <br>
+
+        <!-- Confirmation / Status -->
+
+        <div class="dashboard-card" id="statusCard">
+
+            <h2>Status</h2>
+
+            <div id="statusOutput">
+
+                <p>No result logged yet.</p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="js/quiz.js"></script>
+
+</body>
+
+</html>

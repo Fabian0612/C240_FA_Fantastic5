@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>StudyPilot</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+          href="css/style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<script src="https://cdn.botpress.cloud/webchat/v3.2/inject.js"></script>
+
+<script src="js/chatbot.js"></script>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav>
+
+    <div class="logo">
+
+        StudyPilot
+
+    </div>
+
+    <ul>
+
+        <li><a href="#">Home</a></li>
+
+        <li><a href="dashboard.html">Dashboard</a></li>
+
+        <li><a href="assignment.html">Assignments</a></li>
+
+        <li><a href="lesson.html">Lessons</a></li>
+
+        <li><a href="planner.html">Planner</a></li>
+
+    </ul>
+
+</nav>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>
+
+Understand Every Assignment
+with Artificial Intelligence
+
+</h1>
+
+<p>
+
+StudyPilot helps Polytechnic students
+understand assignment briefs,
+summarise lectures,
+plan their studies,
+and chat with an AI tutor.
+
+</p>
+
+<div class="hero-buttons">
+
+<button id="uploadBtn">
+
+Upload Assignment
+
+</button>
+
+<button id="chatBtn">
+
+Ask AI
+
+</button>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+
+<svg viewBox="0 0 480 420" width="100%" role="img" aria-labelledby="heroTitle heroDesc">
+<title id="heroTitle">Student studying with StudyPilot</title>
+<desc id="heroDesc">A student sitting at a desk with a laptop, with a checklist and an AI chat bubble showing StudyPilot helping break down an assignment.</desc>
+
+<circle cx="240" cy="210" r="190" fill="#eef5ff"/>
+
+<rect x="70" y="300" width="340" height="16" rx="8" fill="#dbeafe"/>
+
+<rect x="120" y="230" width="240" height="80" rx="10" fill="#1e3a8a"/>
+<rect x="132" y="242" width="216" height="56" rx="6" fill="#2563eb"/>
+
+<rect x="150" y="180" width="180" height="70" rx="8" fill="#0f172a"/>
+<rect x="160" y="188" width="160" height="50" rx="4" fill="#eef5ff"/>
+
+<rect x="172" y="198" width="70" height="8" rx="4" fill="#2563eb"/>
+<rect x="172" y="212" width="110" height="6" rx="3" fill="#93c5fd"/>
+<rect x="172" y="224" width="90" height="6" rx="3" fill="#93c5fd"/>
+
+<circle cx="240" cy="150" r="34" fill="#2563eb"/>
+<circle cx="228" cy="142" r="4" fill="#ffffff"/>
+<circle cx="252" cy="142" r="4" fill="#ffffff"/>
+<path d="M226 158 Q240 168 254 158" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+<rect x="330" y="90" width="150" height="90" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<path d="M350 180 L338 198 L362 180 Z" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+
+<rect x="348" y="110" width="22" height="22" rx="6" fill="#2563eb"/>
+<path d="M354 121 L359 126 L367 115" stroke="#ffffff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="378" y="115" width="82" height="8" rx="4" fill="#334155"/>
+
+<rect x="348" y="142" width="22" height="22" rx="6" fill="#22c55e"/>
+<path d="M354 153 L359 158 L367 147" stroke="#ffffff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="378" y="147" width="60" height="8" rx="4" fill="#334155"/>
+
+<rect x="20" y="60" width="120" height="70" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<path d="M60 130 L48 148 L72 130 Z" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="80" cy="95" r="14" fill="#eef5ff"/>
+<path d="M74 95 L79 100 L88 88" stroke="#2563eb" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+</svg>
+
+</div>
+
+</section>
+
+<!-- ================= FEATURES ================= -->
+
+<section class="features">
+
+<div class="card">
+
+<h2>
+
+📄 Assignment Helper
+
+</h2>
+
+<p>
+
+Upload assignment briefs and let AI explain
+the requirements clearly.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>
+
+📚 Lesson Summary
+
+</h2>
+
+<p>
+
+Generate easy-to-understand lecture summaries.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>
+
+🗓 Study Planner
+
+</h2>
+
+<p>
+
+Automatically generate a study schedule.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>
+
+🤖 AI Tutor
+
+</h2>
+
+<p>
+
+Ask questions anytime using the integrated chatbot.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ================= HOW IT WORKS ================= -->
+
+<section class="how">
+
+<h2>
+
+How StudyPilot Works
+
+</h2>
+
+<div class="steps">
+
+<div class="step">
+
+<h3>1</h3>
+
+<p>
+
+Upload Assignment Brief
+
+</p>
+
+</div>
+
+<div class="step">
+
+<h3>2</h3>
+
+<p>
+
+AI Explains Requirements
+
+</p>
+
+</div>
+
+<div class="step">
+
+<h3>3</h3>
+
+<p>
+
+Generate Study Planner
+
+</p>
+
+</div>
+
+<div class="step">
+
+<h3>4</h3>
+
+<p>
+
+Chat with AI Tutor
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= CTA ================= -->
+
+<section class="cta">
+
+<h2>
+
+Ready to Study Smarter?
+
+</h2>
+
+<p>
+
+Start using StudyPilot today.
+
+</p>
+
+<a href="dashboard.html">
+
+<button>
+
+Go To Dashboard
+
+</button>
+
+</a>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<p>
+
+© 2026 StudyPilot
+
+</p>
+
+</footer>
+
+<!-- JavaScript -->
+
+<script src="js/app.js"></script>
+<script src="https://cdn.botpress.cloud/webchat/v3.2/inject.js"></script>
+<script>
+  window.botpress.init({
+      botId: "63d21d8c-d0ad-4936-91da-9651dd8711e2",
+      clientId: "f7c7eb1f-4409-426c-83fc-fe6dc0ca2c31"
+  });
+</script>
+</body>
+</body>
+
+</html>
